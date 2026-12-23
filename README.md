@@ -1,24 +1,23 @@
 # Courses
 
-ملاحظات دراسة لخمس كورسات في الأمن السيبراني، مكتوبة بالعامية المصرية مع المصطلحات التقنية بالإنجليزي.
+Personal study notes for five cybersecurity courses, written in Egyptian Arabic with English technical terms.
 
-مش مواد رسمية ومش بديل عن الكورس. دي ملاحظات شخصية: شرح مبسّط، جداول للمراجعة، ومخططات توضّح الفلو.
+These are personal notes, not official course materials or a replacement for the courses. They include simple explanations, review tables, and flow diagrams.
 
-الشغل الحقيقي هنا: [الـ writeups](https://github.com/Z-Cypher/writeups).
+The practical work is here: [Write-ups](https://github.com/Z-Cypher/writeups).
 
-## الملفات
+## Course Files
 
-| # | الملف | الكورس / الشهادة | إيه اللي جواه |
+| # | File | Course / Certificate | Topics Covered |
 | --- | --- | --- | --- |
-| 01 | [01-eWPT.md](01-eWPT.md) | eWPT — Web Application Penetration Tester (INE Security) | أساسيات الويب و HTTP، الـ Information Gathering، الـ Web Proxies و Burp، XSS و SQLi، والـ File & Resource Attacks و Web Services و CMS |
-| 02 | [02-OSCP.md](02-OSCP.md) | OSCP — PWK / PEN-200 (OffSec) | منهج الـ PWK بالترتيب: Kali و Linux، Bash، الـ Recon، Vulnerability Scanning، Web Attacks، Buffer Overflow، PrivEsc، AD، والـ Tunneling |
-| 03 | [03-eCPPTv2.md](03-eCPPTv2.md) | eCPPT — Penetration Testing Professional (INE Security) | المعمارية والذاكرة والـ Registers، Buffer Overflow، Metasploit، استغلال Linux، و HTTP و الكوكيز و SOP و الـ Web Attacks |
-| 04 | [04-eCTHP.md](04-eCTHP.md) | eCTHP — Threat Hunting Professional (INE Security) | منهجية الـ Hunting، Pyramid of Pain و Kill Chain، تحليل ترافيك الشبكة، والـ Endpoint و Event IDs و الـ SIEM |
-| 05 | [05-eCIR.md](05-eCIR.md) | eCIR — Incident Response (INE Security) | مراحل الـ Incident Handling، تحليل الترافيك بـ Suricata و Zeek، الـ PrivEsc و سرقة الكريدنشال، والـ Lateral Movement و الـ SIEM |
+| 01 | [01-eWPT.md](01-eWPT.md) | eWPT — Web Application Penetration Tester (INE Security) | Web and HTTP basics, information gathering, web proxies and Burp, XSS and SQLi, file and resource attacks, web services, and CMS |
+| 02 | [02-OSCP.md](02-OSCP.md) | OSCP — PWK / PEN-200 (OffSec) | PWK topics in order: Kali and Linux, Bash, recon, vulnerability scanning, web attacks, buffer overflow, privilege escalation, Active Directory, and tunneling |
+| 03 | [03-eCPPTv2.md](03-eCPPTv2.md) | eCPPT — Penetration Testing Professional (INE Security) | Computer architecture and memory, registers, buffer overflow, Metasploit, Linux exploitation, HTTP, cookies, same-origin policy (SOP), and web attacks |
+| 04 | [04-eCTHP.md](04-eCTHP.md) | eCTHP — Threat Hunting Professional (INE Security) | Hunting methods, Pyramid of Pain, Kill Chain, network traffic analysis, endpoints, Event IDs, and SIEM |
+| 05 | [05-eCIR.md](05-eCIR.md) | eCIR — Incident Response (INE Security) | Incident handling stages, traffic analysis with Suricata and Zeek, privilege escalation, credential theft, lateral movement, and SIEM |
 
-## ملاحظات
+## Notes
 
-- المصطلحات التقنية سايبها بالإنجليزي زي ما هي في الكورس، عشان لو دورت عليها تلاقيها.
-- المخططات مكتوبة بـ `mermaid` وبتترسم على GitHub تلقائي.
+- Technical terms stay in English as they appear in the courses, so they are easy to search.
 
-آخر تحديث: ديسمبر 2026
+Last updated: December 2026
