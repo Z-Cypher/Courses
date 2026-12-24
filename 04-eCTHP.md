@@ -1,4 +1,4 @@
-# 🎯 Threat Hunting Professional
+# 🎯 eCTHP: Threat Hunting Professional
 
 > بسم الله الرحمن الرحيم
 > 
