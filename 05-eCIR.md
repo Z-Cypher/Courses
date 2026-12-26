@@ -582,7 +582,7 @@ flowchart LR
 
 | الأتاك | الشرح |
 |---|---|
-| **Password Spraying** | مجموعة يوزرز بيجربوا **نفس الباسورد** |
+| **Password Spraying** | **باسورد واحد** (أو كام باسورد شائع) بيتجرب على **مجموعة يوزرز** |
 | **Samba Vulnerabilities** | Samba هي File Sharing على Linux. الـ **CVE-2007-2447** ثغرة بتسمح للأتاكر بتنفيذ أوامر عن بعد عن طريق الـ Username |
 
 **الحماية:** أظبط **Firewall** أو **SIEM** يطلعلي Alert.
@@ -1008,7 +1008,7 @@ index=main EventCode=4625
 | **4778** | الجلسة اتوصلت تاني (Reconnected) |
 | **4779** | الجلسة اتفصلت (Disconnected) |
 
-> ⚠️ في النوتس كان مكتوب `4748`، غالباً المقصود **4768**. راجعها في الكورس.
+> 📝 **4768** = طلب Kerberos TGT، و**4769** = طلب Service Ticket. خلّي بالك من الفرق بينهم.
 
 #### 1.3 Network Sharing Events
 
@@ -1019,7 +1019,7 @@ index=main EventCode=4625
 | **5143** | اتعدل Network Share |
 | **5144** | اتحذف Network Share |
 
-> ⚠️ في النوتس `5143` مكررة، غالباً المقصود **5144**. راجعها.
+> 📝 ترتيب أحداث الـ Network Share: **5142** إضافة، **5143** تعديل، **5144** حذف.
 
 #### 1.4 Scheduled Task Logging (Task Scheduler Log)
 

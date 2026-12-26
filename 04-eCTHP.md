@@ -141,7 +141,7 @@ Recon → Weaponize → Deliver → Exploit → Install → C&C → Action
 | 7 | **Action** | الهدف الأساسي: يسرق ملفات، أو يشفرها، أو يخرب |
 
 > 🛡️ **IR** (Incident Response): مهمته يوقف الأتاكر قبل ما يحقق هدفه.
-🎯 **Threat Hunter**: مهمته يكشف الأتاكر قبل ما يحقق هدفه.
+> 🎯 **Threat Hunter**: مهمته يكشف الأتاكر قبل ما يحقق هدفه.
 > 
 
 ### 💎 The Diamond Model

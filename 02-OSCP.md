@@ -273,7 +273,7 @@ fi
 
 while IFS= read -r line; do
   [[ -z "$line" ]] && continue
-  echo "Found entry:$line"
+  echo "Found entry: $line"
 done < "$input_file"
 ```
 
@@ -1136,36 +1136,36 @@ flowchart TD
 # Lab Name
 
 ## Scope
--Authorized target:
--Allowed actions:
--Restrictions:
+- Authorized target:
+- Allowed actions:
+- Restrictions:
 
 ## Initial Recon
--Observations:
--Open questions:
+- Observations:
+- Open questions:
 
 ## Enumeration
--Service:
--Evidence:
--What it means:
+- Service:
+- Evidence:
+- What it means:
 
 ## Analysis
--Hypothesis:
--Why I think so:
--What would disprove it:
+- Hypothesis:
+- Why I think so:
+- What would disprove it:
 
 ## Validation
--Lab-only validation:
--Result:
+- Lab-only validation:
+- Result:
 
 ## Lessons Learned
--New concept:
--Mistake:
--How to recognize it next time:
+- New concept:
+- Mistake:
+- How to recognize it next time:
 
 ## References
--Official documentation:
--Research:
+- Official documentation:
+- Research:
 ```
 
 ## Checklist قبل ما تقفل أي Lab

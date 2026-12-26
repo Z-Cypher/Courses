@@ -82,10 +82,10 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    V["Vulnerability<br/>ثغرة موجودة"] --> R["Risk<br/>الضرر المحتمل"]
-    T["Threat<br/>حد عايز يستغلها"] --> R
-    R --> AT["Attack<br/>الاستغلال الفعلي"]
+    V["Vulnerability<br/>ثغرة موجودة"] --> AT["Attack<br/>الاستغلال الفعلي"]
+    T["Threat<br/>حد عايز يستغلها"] --> AT
     AT --> IM["Impact<br/>أقصى ضرر"]
+    IM --> R["Risk<br/>الضرر المحتمل<br/>حسب الـ Severity والـ Impact"]
 ```
 
 ---
@@ -673,7 +673,7 @@ flowchart TD
 
 | المصطلح | الشرح |
 | --- | --- |
-| **WSDL** | Web Service Description Language. ملف **XML** بيوصف الخدمة اللي عند الموقع وإزاي أتكلم معاها وطريقة النقل والبروتوكول |
+| **WSDL** | Web Services Description Language. ملف **XML** بيوصف الخدمة اللي عند الموقع وإزاي أتكلم معاها وطريقة النقل والبروتوكول |
 
 **Protocols:** SOAP | REST | XML-RPC | JSON-RPC
 
@@ -767,7 +767,7 @@ flowchart LR
 
 شكل من أشكال الحماية، الويب أب بيفلتر الـ User Input بإنه بيحذف أو بيمنع حاجات معينة. زي لو اليوزر كتب `script` أو `<` `>` بيحذفهم تلقائياً.
 
-> ⚠️ الفلترة لوحدها ضعيفة ومتتخطاش بسهولة (**Evasion**)، عشان كده الأفضل Encoding + Validation مع بعض.
+> ⚠️ الفلترة لوحدها ضعيفة وبتتخطى بسهولة (**Evasion**)، عشان كده الأفضل Encoding + Validation مع بعض.
 > 
 
 ---

@@ -28,7 +28,7 @@ flowchart LR
 | المصطلح | الشرح |
 | --- | --- |
 | **Machine Code** | مجموعة الأوامر اللي الـ CPU بيفهمها مباشرة، وشكلها **Hexadecimal** |
-| **Assembly** | اللغة اللي بتترجم الـ Machine Code لشكل **قريب من البشر (Human-Readable)** أسهل في القراءة |
+| **Assembly** | التمثيل اللي بيوصف الـ Machine Code بشكل **قريب من البشر (Human-Readable)** وأسهل في القراءة |
 | **Register** | مساحة تخزين **صغيرة وسريعة جداً** جوه الـ CPU نفسه، بيخزن فيها الـ Instructions والقيم المؤقتة وهو شغال |
 
 > ⚠️ **ملحوظة:** كل CPU مختلف عن التاني، لأن كل واحد بيحوّل لـ **Machine Language** خاصة بيه (Instruction Set Architecture) زي `x86` و `x64` و `ARM`.
@@ -355,7 +355,7 @@ Set-Cookie: id=value; Expires=<date>; Path=/example/path; Domain=example.com
 | **Path** | المسار اللي الكوكي شغالة فيه |
 | **Domain** | الدومين اللي الكوكي تابعة له |
 
-> ✏️ **ملحوظة:** المثال `Domain: evil.com` غالباً مقصود بيه مثال لتوضيح خطورة سرقة أو تلاعب في الكوكيز، مش جزء من الـ Format الطبيعي.
+> ✏️ **ملحوظة:** الصيغة الصح للـ Domain هي `Domain=example.com`. ولو شفت دومين تاني زي `evil.com`، فهو مثال توضيحي لخطر سرقة الكوكيز أو التلاعب فيها، مش جزء من الـ Format.
 
 ---
 
