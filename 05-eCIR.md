@@ -710,7 +710,7 @@ reg add HKLM\System\CurrentControlSet\Services\...
 | **Sudo Misconfiguration** | يوزر عنده `sudo` على أمر خطير (بيتشاف بـ `sudo -l`) |
 | **Cron Jobs** | Job بتشتغل بـ root وملفها أو سكريبتها الأتاكر يقدر يعدل فيه |
 | **Kernel Exploits** | استغلال ثغرة في الـ Kernel (زي Dirty COW) |
-| **Weak Permissions** | ملفات حساسة (زي `/etc/passwd`) صلاحياتها ضعيفة |
+| **Weak Permissions** | ملفات حساسة (زي `/etc/shadow`) صلاحياتها ضعيفة. ولو `/etc/passwd` نفسه قابل للكتابة دي برضه privesc، لأن أي حد يقدر يضيف يوزر جديد بـ UID 0 |
 
 **Detection:** تفعيل **auditd**، ومراقبة `/var/log/auth.log` وأوامر زي `sudo` و `find / -perm -4000`.
 
@@ -861,7 +861,7 @@ net view
 
 ---
 
-# 📘 Section 04: SOC 3.0 Operations & Analytics
+# 📘 Section 04: SOC Operations & Analytics
 
 ## 4.1 SIEM Fundamentals & Open Source Solutions
 
