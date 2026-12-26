@@ -507,7 +507,7 @@ flowchart TD
 
 # 📘 Section 07: Common Attacks
 
-## Module 01: HTTP Method Tampering
+## Module 7.1: HTTP Method Tampering
 
 أتاك بتلاعب فيه بالـ **HTTP Verb**، بغير الـ Method عشان أعمل حاجة ليها Impact. زي:
 
@@ -519,7 +519,7 @@ flowchart TD
 
 ---
 
-## Module 02: Sensitive Data Exposure
+## Module 7.2: Sensitive Data Exposure
 
 **Information Disclosure**: مشكلة في الويب أب بتتسبب في تسريب الداتا.
 
@@ -533,7 +533,7 @@ flowchart TD
 
 ---
 
-## Module 03: Broken Authentication
+## Module 7.3: Broken Authentication
 
 أتاك **Brute-Force** لحد ما أعمل Login Success. **الشرط إن مايكونش فيه Rate Limit.**
 
@@ -544,7 +544,7 @@ flowchart TD
 
 ---
 
-## Module 04: Session Management
+## Module 7.4: Session Management
 
 **Session**: المدة الزمنية اللي بيحصل فيها Interaction بين اليوزر والويب سيرفر. يعني الجلسة اللي بيني وبين الويب أب.
 
@@ -576,7 +576,7 @@ sequenceDiagram
 
 ---
 
-## Module 05: CSRF
+## Module 7.5: CSRF
 
 **Cross-Site Request Forgery**: أخدع اليوزر عشان يعمل حاجة Malicious من غير ما يعرف، زي إنه يمسح الأكونت أو يغير الباسورد بتاعه.
 
