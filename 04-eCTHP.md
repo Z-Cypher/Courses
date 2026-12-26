@@ -356,7 +356,7 @@ CTI  →  Network  →  Endpoint
 | **NeoPI** | Python Script بيطلع الملفات اللي ممكن تكون WebShell (بيدور على كود مشفر أو Obfuscated) |
 | **BackdoorMan** | Python برضه، بيساعدني أكتشف الـ Malicious و Hidden PHP Scripts |
 | **Web Shell Detector** | من أحسن الأدوات لأنها بتدعم أنواع WebShells مختلفة |
-| **Nprocwatch** | بتراقب وتسجل الـ Processes اللي بتشتغل |
+| **pspy** | بتراقب وتسجل الـ Processes اللي بتشتغل لايف من غير ما تحتاج root، فبتشوف الـ Command اللي الويب سيرفر شغّله حتى لو العملية خلصت بسرعة |
 
 ### 🔍 أدور على WebShell إزاي؟
 
