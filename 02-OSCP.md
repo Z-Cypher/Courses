@@ -1,4 +1,4 @@
-# OSCP (PWK / PEN-200) — Complete Study Notes
+# OSCP (PWK / PEN-200) — Summary Study Notes
 
 ## شرح بالعامية المصرية
 
