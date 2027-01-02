@@ -1,10 +1,8 @@
 # Security+ notes moved
 
-The CompTIA Security+ book now lives in the Prerequisites repo:
+The CompTIA Security+ book now lives in this repo, under `prerequisites/`:
 
-**[Z-Cypher/Prerequisites](https://github.com/Z-Cypher/Prerequisites)**
+- Book (Markdown): [prerequisites/security-plus/notes.md](https://github.com/Z-Cypher/Courses/blob/main/prerequisites/security-plus/notes.md)
+- Book (PDF): [prerequisites/security-plus/CompTIA-SecurityPlus-Notes.pdf](https://github.com/Z-Cypher/Courses/blob/main/prerequisites/security-plus/CompTIA-SecurityPlus-Notes.pdf)
 
-- Book (Markdown): [security-plus/notes.md](https://github.com/Z-Cypher/Prerequisites/blob/main/security-plus/notes.md)
-- Book (PDF): [security-plus/CompTIA-SecurityPlus-Notes.pdf](https://github.com/Z-Cypher/Prerequisites/blob/main/security-plus/CompTIA-SecurityPlus-Notes.pdf)
-
-The other course notes in this repo are unchanged.
+The index for every course in this repo is the [README](../README.md).
