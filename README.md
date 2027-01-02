@@ -8,6 +8,18 @@ These are self-study notes. No certification is claimed for any of them: this re
 
 The practical work is here: [Write-ups](https://github.com/Z-Cypher/writeups).
 
+## Course books
+
+The longer books, each with a typeset PDF, live in three repos split by track:
+
+| Track | Repo | Courses |
+| --- | --- | --- |
+| Foundations | [Prerequisites](https://github.com/Z-Cypher/Prerequisites) | CompTIA Security+ (finished), Linux+, Network+ |
+| Offensive | [Offensive-Security-Courses](https://github.com/Z-Cypher/Offensive-Security-Courses) | eJPT, eCPPT, OSCP, CRTP, eWPT, Web Pentest & Bug Hunting, eMAPT |
+| Defensive | [Defensive-Security-Courses](https://github.com/Z-Cypher/Defensive-Security-Courses) | eCIR, eCTHP |
+
+The CompTIA Security+ book that used to sit in `security-plus/` here has moved to [Prerequisites](https://github.com/Z-Cypher/Prerequisites/tree/main/prerequisites/security-plus).
+
 ## Course Files
 
 | # | File | Course / Certificate | Topics Covered |
@@ -30,4 +42,4 @@ The practical work is here: [Write-ups](https://github.com/Z-Cypher/writeups).
 
 - Technical terms stay in English as they appear in the courses, so they are easy to search.
 
-Last updated: December 2026
+Last updated: January 2027
