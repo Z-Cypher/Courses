@@ -17,7 +17,7 @@ Three folders, split by track. Each course has its own folder holding the book a
 | Course | Book (Markdown) | PDF | Status |
 | --- | --- | --- | --- |
 | CompTIA Security+ (SY0-701) | [notes.md](prerequisites/security-plus/notes.md) | [CompTIA-SecurityPlus-Notes.pdf](prerequisites/security-plus/CompTIA-SecurityPlus-Notes.pdf) | Complete |
-| CompTIA Linux+ | — | — | Notes coming |
+| CompTIA Linux+ | [notes.md](prerequisites/linux-plus/notes.md) | [CompTIA-LinuxPlus-Notes.pdf](prerequisites/linux-plus/CompTIA-LinuxPlus-Notes.pdf) | Complete |
 | CompTIA Network+ | — | — | Notes coming |
 
 ### Offensive — [offensive/](offensive/)
